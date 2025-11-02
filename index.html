@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SpaceShip</title>
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <div id="game-container">
+      <canvas id="canvas"></canvas>
+      <div id="ui-overlay">
+        <div id="score-display">Score: 0</div>
+        <div id="distance-display">Distance: 0</div>
+      </div>
+      <div id="game-over-screen">
+        <div id="game-over-text">GAME OVER</div>
+        <div id="final-score">Score: 0</div>
+        <button id="replay-button">PLAY AGAIN</button>
+      </div>
+    </div>
+
+    <audio id="horn-sound" src="./sounds/ding.mp3"></audio>
+    <audio id="collision-sound" src="./sounds/boom.mp3"></audio>
+    <audio id="thrust-sound" src="./sounds/engine.mp3"></audio>
+
+    <script src="./js/physics.js"></script>
+    <script src="./js/spaceship.js"></script>
+    <script src="./js/obstacles.js"></script>
+    <script src="./js/collison.js"></script>
+    <script src="./js/scoring.js"></script>
+    <script src="./js/overlay.js"></script>
+    <script src="./js/main.js"></script>
+  </body>
+</html>
